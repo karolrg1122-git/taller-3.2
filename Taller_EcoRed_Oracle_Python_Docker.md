@@ -222,6 +222,8 @@ DB_USER=ECORED
 DB_PASSWORD=REEMPLAZAR
 DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 ```
+<img width="1919" height="513" alt="image" src="https://github.com/user-attachments/assets/120519f2-c03d-45ba-a345-c1ad7d3a07ff" />
+
 
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
 
