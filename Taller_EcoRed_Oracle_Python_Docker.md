@@ -195,6 +195,8 @@ ecored-oracle/
 
 ## Fase 3. Configurar la conexión a Oracle
 <img width="940" height="950" alt="image" src="https://github.com/user-attachments/assets/2350eb12-2e17-48b5-9c01-9b205713dc97" />
+<img width="952" height="945" alt="image" src="https://github.com/user-attachments/assets/e32656b0-b8f8-4171-85b0-779103c024e6" />
+
 
 
 ### Paso 3.1. Obtener la cadena de conexión
