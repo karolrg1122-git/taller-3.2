@@ -212,6 +212,8 @@ En la instancia de OCI, selecciona **Database connection**. En **TLS authenticat
 ```powershell
 Copy-Item .env.example .env
 ```
+<img width="955" height="938" alt="image" src="https://github.com/user-attachments/assets/0d446ebb-e3dd-453d-98ad-cec83c7e09bd" />
+
 
 Abre `.env` y reemplaza los valores de ejemplo:
 
