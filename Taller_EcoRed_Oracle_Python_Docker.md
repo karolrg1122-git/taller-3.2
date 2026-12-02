@@ -269,6 +269,8 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 | Ciudad | Bogotá |
 | Sector | Reciclaje |
 <img width="1919" height="990" alt="image" src="https://github.com/user-attachments/assets/e2bbb9fc-cfda-4f44-868c-1ead1d1b0e9e" />
+<img width="1919" height="939" alt="image" src="https://github.com/user-attachments/assets/e59e062b-953e-43e0-aa5e-26d2df2323df" />
+
 
 Pulsa **Guardar empresa**.
 
