@@ -287,6 +287,8 @@ En Materiales registra:
 | Ubicación | Bodega principal |
 
 Pulsa **Guardar publicación**.
+<img width="1913" height="984" alt="image" src="https://github.com/user-attachments/assets/4fb28fb9-d43c-40ca-b0d7-b82a710d907f" />
+
 
 ### Paso 4.5. Verificar la información en Oracle
 
