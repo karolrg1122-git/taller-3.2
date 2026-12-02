@@ -245,6 +245,8 @@ py -3.12 -m venv .venv
 ```powershell
 .\.venv\Scripts\python.exe app.py
 ```
+<img width="1919" height="995" alt="image" src="https://github.com/user-attachments/assets/79bb28f8-5c96-40df-8a2a-fd01d4565650" />
+
 
 Abre http://localhost:5000/api/estado. El resultado esperado es:
 
