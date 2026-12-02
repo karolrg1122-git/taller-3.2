@@ -190,6 +190,8 @@ ecored-oracle/
 ```
 
 `frontend/` contiene la interfaz; `app.py` contiene el backend; `requirements.txt` contiene las dependencias. No se requiere programar el frontend ni el backend.
+<img width="1796" height="537" alt="image" src="https://github.com/user-attachments/assets/b1a40edc-326d-4144-8b4c-a6f755b6be44" />
+
 
 ## Fase 3. Configurar la conexión a Oracle
 
