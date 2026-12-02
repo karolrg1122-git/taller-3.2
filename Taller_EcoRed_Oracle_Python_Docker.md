@@ -204,6 +204,8 @@ ecored-oracle/
 ### Paso 3.1. Obtener la cadena de conexión
 
 En la instancia de OCI, selecciona **Database connection**. En **TLS authentication**, selecciona **TLS** (no Mutual TLS). Copia la cadena completa del servicio `ecored_low` (o el servicio LOW mostrado por OCI), sin el nombre del alias ni el signo igual que lo separa del descriptor. Debe ser el descriptor que empieza por `(description=`. No necesitas descargar un wallet.
+<img width="942" height="914" alt="image" src="https://github.com/user-attachments/assets/03778b58-ef6a-4fc8-8dbe-a41fee52cc40" />
+
 
 ### Paso 3.2. Crear el archivo de variables de entorno
 
