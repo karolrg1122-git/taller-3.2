@@ -370,6 +370,8 @@ docker start ecored-container
 
 Vuelve a abrir http://localhost:8080 y comprueba que los registros continúan disponibles.
 <img width="1800" height="959" alt="image" src="https://github.com/user-attachments/assets/8b288d3a-2bb3-4c20-bd20-cd2ca84ff4e1" />
+<img width="1595" height="999" alt="image" src="https://github.com/user-attachments/assets/cb65a9ac-bb5c-4e07-bb12-50ca1ccf5176" />
+
 
 
 ## Reto y entregable
