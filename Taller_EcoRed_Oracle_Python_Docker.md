@@ -354,6 +354,8 @@ docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env eco
 ```
 
 `-p` conecta el puerto 8080 local con el 5000 del contenedor. `--env-file` proporciona las variables de conexión sin incorporarlas a la imagen. En Docker Desktop selecciona **Containers** y comprueba el estado del contenedor.
+<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/812f2937-081f-4b5d-8e02-ee42bac160f8" />
+
 
 ### Paso 5.4. Probar la aplicación
 
