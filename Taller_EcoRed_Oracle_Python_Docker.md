@@ -236,6 +236,8 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 <img width="1919" height="1024" alt="image" src="https://github.com/user-attachments/assets/5ec9757a-1a46-4bc5-b4f3-b366689dc0de" />
+<img width="1897" height="259" alt="image" src="https://github.com/user-attachments/assets/bb24be60-09a7-45cd-a661-3e65b6930400" />
+
 
 
 ### Paso 4.2. Ejecutar el backend
